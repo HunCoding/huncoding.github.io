@@ -1,1 +1,6 @@
 <!-- A placeholder to allow defining custom metadata -->
+{% if page.scenes %}
+<link rel="stylesheet" href="{{ '/assets/css/scenes.css' | relative_url }}">
+<script defer src="{{ '/assets/js/scenes/core.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/scenes/' | append: page.scenes | append: '.js' | relative_url }}"></script>
+{% endif %}
